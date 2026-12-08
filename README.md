@@ -55,8 +55,8 @@ flowchart LR
 ### 1. Get the repository
 
 ```bash
-git clone <repo-url>
-cd banchecker
+git clone https://github.com/alpin1zz/whatsapp-banchecker-script
+cd whatsapp-banchecker-script
 ```
 
 ### 2. Install the runtimes
@@ -100,8 +100,8 @@ php -S 0.0.0.0:8080
 
 ```bash
 # copy the folder to the web root
-cp -r banchecker /opt/lampp/htdocs/
-# http://localhost/banchecker/api.php
+cp -r whatsapp-banchecker-script /opt/lampp/htdocs/
+# http://localhost/whatsapp-banchecker-script/api.php
 ```
 
 ### 5. Verify
