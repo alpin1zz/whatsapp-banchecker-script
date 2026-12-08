@@ -125,7 +125,7 @@ does not respond:
 ## Project structure
 
 ```
-banchecker/
+whatsapp-banchecker-script/
 ├── api.php                    # ban lookup API
 ├── history.php                # query history (JSON)
 ├── relay.php                  # ENC relay test tool
